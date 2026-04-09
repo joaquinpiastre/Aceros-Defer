@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#111111" />
+  <title>Aceros Defer S.A. — Materiales metalúrgicos | San Rafael, Mendoza</title>
+  <meta name="description" content="Distribuidora de acero, hierro y ferretería industrial en San Rafael, Mendoza. Más de 30 años de trayectoria." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@300;400&family=Bebas+Neue&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <canvas id="particle-canvas" aria-hidden="true"></canvas>
+
+  <div class="page-wrap">
+    <header class="nav" id="nav">
+      <a href="#inicio" class="nav-logo"><span class="w">ACEROS</span> <span class="g">DEFER</span></a>
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="nav-panel"
+        aria-label="Abrir menú de navegación"
+      >
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+      </button>
+      <div class="nav-backdrop" id="nav-backdrop" aria-hidden="true"></div>
+      <div class="nav-panel" id="nav-panel">
+        <nav class="nav-links" aria-label="Principal">
+          <a href="#nosotros">Nosotros</a>
+          <a href="#productos">Productos</a>
+          <a href="#resenas">Reseñas</a>
+          <a href="#contacto">Contacto</a>
+        </nav>
+        <a class="btn btn-primary nav-cta nav-cta--panel" href="#contacto">Solicitar presupuesto</a>
+      </div>
+      <a class="btn btn-primary nav-cta nav-cta--bar" href="#contacto">Solicitar presupuesto</a>
+    </header>
+
+    <main id="inicio">
+      <section class="hero" aria-label="Inicio">
+        <div class="hero-inner">
+          <p class="hero-tag">San Rafael, Mendoza — Desde 1993</p>
+          <div class="hero-lines">
+            <div class="hero-line">
+              <span class="hero-line-inner"><span class="hero-line-text hero-line-text--light">ACERO</span></span>
+            </div>
+            <div class="hero-line">
+              <span class="hero-line-inner"><span class="hero-line-text hero-line-text--lime">Y HIERRO</span></span>
+            </div>
+            <div class="hero-line">
+              <span class="hero-line-inner"><span class="hero-line-text hero-line-text--light">DE VERDAD</span></span>
+            </div>
+          </div>
+          <p class="hero-desc">
+            Distribución de materiales metalúrgicos para la industria, construcción,
+            arquitectura y decoración. Más de 30 años en el sur de Mendoza.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#productos">Ver productos</a>
+            <a class="btn btn-outline" href="#contacto">Contactarnos</a>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <div class="hero-stat-num">30+</div>
+              <div class="hero-stat-label">años</div>
+            </div>
+            <div>
+              <div class="hero-stat-num">4.000</div>
+              <div class="hero-stat-label">m²</div>
+            </div>
+            <div>
+              <div class="hero-stat-num">15</div>
+              <div class="hero-stat-label">empleados</div>
+            </div>
+          </div>
+        </div>
+        <div class="scroll-hint">
+          <div class="scroll-hint-line" aria-hidden="true"></div>
+          <span>Scroll</span>
+        </div>
+      </section>
+
+      <div class="trust-strip" role="presentation">
+        <div class="trust-strip-inner">
+          <span class="trust-item">Stock permanente en depósito</span>
+          <span class="trust-item">Asesoramiento técnico en mostrador</span>
+          <span class="trust-item">Entregas en obra con flota propia</span>
+          <span class="trust-item">Atención a industria y particulares</span>
+        </div>
+      </div>
+
+      <div class="marquee-wrap" aria-hidden="true">
+        <div class="marquee">
+          <div class="marquee-track">
+            <span>Caños estructurales ◆ Perfiles ◆ Hierros ◆ Chapas ◆ Tejidos y alambres ◆ Cemento y cal ◆ Ferretería ◆</span>
+          </div>
+          <div class="marquee-track">
+            <span>Caños estructurales ◆ Perfiles ◆ Hierros ◆ Chapas ◆ Tejidos y alambres ◆ Cemento y cal ◆ Ferretería ◆</span>
+          </div>
+        </div>
+      </div>
+
+      <section class="nosotros" id="nosotros">
+        <div class="section-head io-hidden" data-io>
+          <p class="section-kicker">Conocenos</p>
+          <h2 class="section-title">Nosotros y la empresa</h2>
+        </div>
+        <p class="nosotros-lead io-hidden" data-io>
+          Una misma historia: quiénes somos, cómo crecimos y qué ofrecemos hoy en San Rafael y la región.
+          Usá los accesos rápidos para ir directo a cada parte.
+        </p>
+
+        <nav class="about-subnav io-hidden" data-io aria-label="Subsecciones Nosotros">
+          <span class="about-subnav-label">En esta página</span>
+          <a href="#nosotros-historia">Historia</a>
+          <a href="#nosotros-empresa">Trayectoria</a>
+          <a href="#resenas">Reseñas</a>
+        </nav>
+
+        <div class="pilares-grid io-hidden" data-io>
+          <div class="pilar-card">
+            <div class="pilar-icon pilar-icon--stock" aria-hidden="true"></div>
+            <p class="pilar-title">Amplio surtido</p>
+            <p class="pilar-text">Caños, perfiles, hierros, chapas y ferretería industrial para que tu obra no se detenga.</p>
+          </div>
+          <div class="pilar-card">
+            <div class="pilar-icon pilar-icon--camion" aria-hidden="true"></div>
+            <p class="pilar-title">Llevamos el material</p>
+            <p class="pilar-text">Cinco unidades propias para coordinar entregas puntuales en obra, taller o destino.</p>
+          </div>
+          <div class="pilar-card">
+            <div class="pilar-icon pilar-icon--asesor" aria-hidden="true"></div>
+            <p class="pilar-title">Equipo en terreno</p>
+            <p class="pilar-text">Más de una década de experiencia promedio en depósito y ventas para asesorarte bien.</p>
+          </div>
+        </div>
+
+        <div class="nosotros-grid io-hidden" data-io>
+          <div class="nosotros-text" id="nosotros-historia">
+            <h3 class="block-title">Historia</h3>
+            <p>
+              <span class="hl">Aceros Defer S.A.</span> nació en <span class="hl">1993</span> en
+              <span class="hl">San Rafael, Mendoza</span>, como respuesta a la demanda regional de
+              materiales metalúrgicos confiables para la industria y la construcción.
+            </p>
+            <p>
+              A lo largo de más de tres décadas consolidamos relaciones con proveedores y
+              clientes, priorizando stock, asesoramiento técnico y entregas puntuales en obra y taller.
+            </p>
+            <p>
+              En <span class="hl">2005</span> la empresa tomó forma societaria como
+              <span class="hl">S.A.</span>, reforzando su estructura y su compromiso de largo plazo
+              con el desarrollo del sur mendocino.
+            </p>
+            <blockquote class="quote">
+              “La confianza se construye con cada entrega y con cada tonelada que pasa por nuestro depósito.”
+              <cite>— Derly Moreno, Presidente</cite>
+            </blockquote>
+          </div>
+          <div class="timeline-wrap" id="nosotros-empresa">
+            <h3 class="block-title">Trayectoria de la empresa</h3>
+            <div class="timeline" aria-label="Línea de tiempo">
+              <article class="timeline-item" data-io-tl style="--tl-delay: 0s">
+                <div class="timeline-year">1993</div>
+                <p class="timeline-desc">Fundación en San Rafael. Primeros pasos en distribución de acero y hierro para la región.</p>
+              </article>
+              <article class="timeline-item" data-io-tl style="--tl-delay: 0.12s">
+                <div class="timeline-year">2000s</div>
+                <p class="timeline-desc">Ampliación de catálogo: perfiles, chapas y soluciones para obra gruesa y herrería.</p>
+              </article>
+              <article class="timeline-item" data-io-tl style="--tl-delay: 0.24s">
+                <div class="timeline-year">2005</div>
+                <p class="timeline-desc">Refundación como sociedad anónima: Aceros Defer S.A.</p>
+              </article>
+              <article class="timeline-item" data-io-tl style="--tl-delay: 0.36s">
+                <div class="timeline-year">Hoy</div>
+                <p class="timeline-desc">4.000 m² de depósito, flota propia y equipo humano dedicado al servicio industrial y particular.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <div class="resenas io-hidden" data-io id="resenas">
+          <div class="resenas-head">
+            <div class="resenas-rating">
+              <div class="resenas-rating-num"><span>4,9</span> / 5</div>
+              <div class="resenas-stars" aria-hidden="true">★★★★★</div>
+              <p class="section-kicker resenas-kicker">Valoración orientativa</p>
+            </div>
+            <p class="resenas-google-note">
+              Sumá acá el widget oficial de Google Maps o enlazá tu ficha para mostrar reseñas reales verificadas.
+            </p>
+          </div>
+          <div class="resenas-grid">
+            <article class="review-card">
+              <p class="review-card-stars" aria-label="5 de 5 estrellas">★★★★★</p>
+              <p class="review-card-text">“Siempre tienen lo que pedimos para la estructura y nos asesoran con tiempos y medidas. Muy serios en las entregas.”</p>
+              <div class="review-card-meta">
+                <span class="review-card-name">Marcelo R.</span>
+                <span class="review-card-role">Constructor — San Rafael</span>
+              </div>
+            </article>
+            <article class="review-card">
+              <p class="review-card-stars" aria-label="5 de 5 estrellas">★★★★★</p>
+              <p class="review-card-text">“Llevamos años comprando hierros y mallas. El depósito es ordenado y el trato es directo, sin vueltas.”</p>
+              <div class="review-card-meta">
+                <span class="review-card-name">Lucía G.</span>
+                <span class="review-card-role">Herrería — Valle Grande</span>
+              </div>
+            </article>
+            <article class="review-card">
+              <p class="review-card-stars" aria-label="5 de 5 estrellas">★★★★★</p>
+              <p class="review-card-text">“Nos mandaron el material a obra cuando lo necesitábamos. Buen precio y buena comunicación con despacho.”</p>
+              <div class="review-card-meta">
+                <span class="review-card-name">Javier P.</span>
+                <span class="review-card-role">Obra industrial — Mendoza</span>
+              </div>
+            </article>
+          </div>
+          <p class="resenas-disclaimer">
+            Los textos anteriores son <strong>ejemplos ilustrativos</strong> para el diseño de la web. Reemplazalos por opiniones reales de tu
+            <a href="https://www.google.com/maps" rel="noopener noreferrer" target="_blank">perfil de Google Business</a>
+            o insertá el código del widget de reseñas que Google provee para sitios autorizados.
+          </p>
+        </div>
+      </section>
+
+      <section class="productos" id="productos">
+        <div class="section-head io-hidden" data-io>
+          <p class="section-kicker">Catálogo</p>
+          <h2 class="section-title">Productos</h2>
+        </div>
+        <div class="productos-grid">
+          <article class="product-card io-hidden" data-io>
+            <span class="product-card-num">01</span>
+            <p class="product-tag">Estructural</p>
+            <h3 class="product-title">Caños estructurales</h3>
+            <p class="product-desc">Caños redondos y cuadrados laminados en frío o caliente. Diseñados para minimizar tensiones residuales y maximizar vida útil.</p>
+          </article>
+          <article class="product-card io-hidden" data-io>
+            <span class="product-card-num">02</span>
+            <p class="product-tag">Perfiles</p>
+            <h3 class="product-title">Perfiles</h3>
+            <p class="product-desc">Ángulos, planchuelas, IPN, UPN y perfiles C de acero bajo carbono para estructuras metálicas y herrería.</p>
+          </article>
+          <article class="product-card io-hidden" data-io>
+            <span class="product-card-num">03</span>
+            <p class="product-tag">Hormigón / obra</p>
+            <h3 class="product-title">Hierros</h3>
+            <p class="product-desc">Hierros aletados y lisos, cuadrados, malla hormigón sima y material desplegado. Dureza natural, laminación en caliente.</p>
+          </article>
+          <article class="product-card io-hidden" data-io>
+            <span class="product-card-num">04</span>
+            <p class="product-tag">Chapas</p>
+            <h3 class="product-title">Chapas</h3>
+            <p class="product-desc">Chapas galvanizadas, perforadas, estampadas, sinusoidales y trapezoidales bajo normas Siderar IRAM-IAS U 500-214.</p>
+          </article>
+          <article class="product-card io-hidden" data-io>
+            <span class="product-card-num">05</span>
+            <p class="product-tag">Cercos</p>
+            <h3 class="product-title">Tejidos y alambres</h3>
+            <p class="product-desc">Tejido romboidal, alambres recocidos, galvanizados, de púas y rurales. Robustos y permanentes.</p>
+          </article>
+          <article class="product-card io-hidden" data-io>
+            <span class="product-card-num">06</span>
+            <p class="product-tag">Obra</p>
+            <h3 class="product-title">Cemento y cal</h3>
+            <p class="product-desc">Para todo tipo de hormigones y aplicaciones estructurales con características físicas, químicas y mecánicas de primera línea.</p>
+          </article>
+          <article class="product-card io-hidden" data-io>
+            <span class="product-card-num">07</span>
+            <p class="product-tag">Taller</p>
+            <h3 class="product-title">Ferretería</h3>
+            <p class="product-desc">Fijaciones, tornillería, electrodos, discos de corte, pinturas, antióxidos, herramientas de calidad internacional.</p>
+          </article>
+          <div class="product-card-cta io-hidden" data-io>
+            <h3>¿Necesitás algo específico?</h3>
+            <a class="btn btn-primary" href="#contacto">Solicitar presupuesto</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="cifras" aria-label="Cifras">
+        <div class="cifras-ghost">DEFER</div>
+        <div class="cifras-grid">
+          <div class="cifra-cell io-hidden" data-io>
+            <div class="cifra-num"><span data-counter data-target="30" data-suffix="+">0</span></div>
+            <p class="cifra-label">Años</p>
+          </div>
+          <div class="cifra-cell io-hidden" data-io>
+            <div class="cifra-num"><span data-counter data-target="4000" data-format="dot">0</span></div>
+            <p class="cifra-label">m²</p>
+          </div>
+          <div class="cifra-cell io-hidden" data-io>
+            <div class="cifra-num"><span data-counter data-target="15">0</span></div>
+            <p class="cifra-label">Empleados</p>
+          </div>
+          <div class="cifra-cell io-hidden" data-io>
+            <div class="cifra-num"><span data-counter data-target="5">0</span></div>
+            <p class="cifra-label">Camiones</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="contacto" id="contacto">
+        <div class="section-head io-hidden" data-io>
+          <p class="section-kicker">Escríbanos</p>
+          <h2 class="section-title">Contacto</h2>
+        </div>
+        <div class="contacto-grid">
+          <div class="contacto-info io-hidden" data-io>
+            <p>Coordinamos entregas y asesoramiento según tu obra, industria o proyecto. Completá el formulario o visitanos en San Rafael.</p>
+            <ul class="contacto-list">
+              <li>
+                <strong>Dirección</strong>
+                Av. Ballofet 3000 (esq. Av. Los Filtros), San Rafael, Mendoza
+              </li>
+              <li>
+                <strong>Horario</strong>
+                Lunes a Viernes 8:00–18:00 / Sábados 8:00–13:00
+              </li>
+              <li>
+                <strong>Entregas</strong>
+                5 camiones propios para entrega en obra, taller o destino
+              </li>
+            </ul>
+          </div>
+          <form class="contacto-form io-hidden" data-io id="form-contacto" novalidate>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" name="nombre" autocomplete="name" required />
+              </div>
+              <div class="form-field">
+                <label for="campo-empresa">Empresa</label>
+                <input type="text" id="campo-empresa" name="empresa" autocomplete="organization" />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="telefono">Teléfono</label>
+                <input type="tel" id="telefono" name="telefono" autocomplete="tel" />
+              </div>
+              <div class="form-field">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" autocomplete="email" required />
+              </div>
+            </div>
+            <div class="form-field">
+              <label for="producto">Producto</label>
+              <select id="producto" name="producto" required>
+                <option value="" disabled selected>Seleccioná una opción</option>
+                <option>Caños estructurales</option>
+                <option>Perfiles</option>
+                <option>Hierros</option>
+                <option>Chapas</option>
+                <option>Tejidos y alambres</option>
+                <option>Cemento y cal</option>
+                <option>Ferretería</option>
+                <option>Consulta general</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="mensaje">Mensaje</label>
+              <textarea id="mensaje" name="mensaje" required></textarea>
+            </div>
+            <button type="submit" class="form-submit">Enviar consulta</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-grid">
+        <div class="footer-logo">
+          <span class="w">ACEROS</span> <span class="g">DEFER</span>
+          <span class="sa">S.A.</span>
+        </div>
+        <p class="footer-copy">© 2025 Aceros Defer S.A. — San Rafael, Mendoza, Argentina</p>
+        <nav class="footer-links" aria-label="Pie">
+          <a href="#nosotros">Nosotros</a>
+          <a href="#productos">Productos</a>
+          <a href="#resenas">Reseñas</a>
+          <a href="#contacto">Contacto</a>
+        </nav>
+      </div>
+    </footer>
+  </div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
